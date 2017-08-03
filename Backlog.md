@@ -1,11 +1,15 @@
 - [ ] Find Plotting library
   - [ ] Check candidates  
     *Note: Check on other sites too*
-    - [ ] [Gral](http://trac.erichseifert.de/gral/)  
-    - [ ] [JFreeChart](http://www.jfree.org/jfreechart/)
-    - [ ] [JavaFX](http://docs.oracle.com/javafx/2/charts/jfxpub-charts.htm) with [JavaFX Utilities](https://github.com/gillius/jfxutils)
-    - [ ] [JChart2d](http://jchart2d.sourceforge.net/)
-    - [ ] [Jzy3d](http://www.jzy3d.org/index.php)
-    - [ ] Others
-      - [ ] [List 1](http://trac.erichseifert.de/gral/wiki/Comparison)
-      - [ ] [List 2](http://java-source.net/open-source/charting-and-reporting)
+    - [ ] Java
+      - [ ] [Gral](http://trac.erichseifert.de/gral/)  
+      - [ ] [JFreeChart](http://www.jfree.org/jfreechart/)
+      - [ ] [JavaFX](http://docs.oracle.com/javafx/2/charts/jfxpub-charts.htm) with [JavaFX Utilities](https://github.com/gillius/jfxutils)
+      - [ ] [JChart2d](http://jchart2d.sourceforge.net/)
+      - [ ] [Jzy3d](http://www.jzy3d.org/index.php)
+      - [ ] Others
+        - [ ] [List 1](http://trac.erichseifert.de/gral/wiki/Comparison)
+        - [ ] [List 2](http://java-source.net/open-source/charting-and-reporting)
+    - [ ] Javascript
+      *Note: Check how you can talk to the webview*
+      - [ ] [Plot.ly](https://plot.ly/javascript/plotlyjs-events/)
