@@ -1,5 +1,7 @@
 - [ ] Find Plotting library
   - [ ] Check candidates  
+    - Criteria
+      - Interactivity - user hovers over plot, return position, update elements, zoom, etc
     *Note: Check on other sites too*
     - [ ] Java
       - [ ] [Gral](http://trac.erichseifert.de/gral/)  
