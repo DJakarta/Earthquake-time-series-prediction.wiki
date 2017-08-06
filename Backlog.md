@@ -6,7 +6,7 @@
 
     *Note: Check on other sites too*
     - [ ] Java
-      - [ ] [Gral](http://trac.erichseifert.de/gral/)  
+      - [ ] [Gral](http://trac.erichseifert.de/gral/) - swing, nice API  
       - [ ] [JFreeChart](http://www.jfree.org/jfreechart/)
       - [ ] [JavaFX](http://docs.oracle.com/javafx/2/charts/jfxpub-charts.htm) with [JavaFX Utilities](https://github.com/gillius/jfxutils)
       - [ ] [JChart2d](http://jchart2d.sourceforge.net/)
