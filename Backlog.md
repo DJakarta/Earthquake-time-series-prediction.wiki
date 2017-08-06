@@ -14,6 +14,6 @@
       - [ ] Others
         - [ ] [List 1](http://trac.erichseifert.de/gral/wiki/Comparison)
         - [ ] [List 2](http://java-source.net/open-source/charting-and-reporting)
-    - [ ] Javascript
+    - [ ] Javascript  
       *Note: Check how you can talk to the webview*
       - [ ] [Plot.ly](https://plot.ly/javascript/plotlyjs-events/)
