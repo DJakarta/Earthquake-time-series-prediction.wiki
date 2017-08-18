@@ -17,3 +17,7 @@
     - [ ] Javascript  
       *Note: Check how you can talk to the webview*
       - [ ] [Plot.ly](https://plot.ly/javascript/plotlyjs-events/)
+
+- [ ] Find XML library
+    - [ ] [Java DOM Parser](http://www.mkyong.com/java/how-to-read-xml-file-in-java-dom-parser/)
+    - [ ] [Java SAX Parser](https://www.tutorialspoint.com/java_xml/java_sax_parse_document.htm)
