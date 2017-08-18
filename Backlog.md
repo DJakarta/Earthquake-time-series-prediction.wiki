@@ -1,5 +1,5 @@
-- [ ] Find Plotting library
-  - [ ] Check candidates  
+- [?] Find Plotting library
+  - [?] Check candidates  
     - Criteria
       - Interactivity - user hovers over plot, return position, update elements, zoom, etc
       - Ease of API use
