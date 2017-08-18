@@ -1,0 +1,1 @@
+[Multiple JFreeCharts on a window](https://stackoverflow.com/a/11975038)
