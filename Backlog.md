@@ -1,11 +1,11 @@
-- [?] Find Plotting library
+- [x] Find Plotting library
   - [?] Check candidates  
     - Criteria
       - Interactivity - user hovers over plot, return position, update elements, zoom, etc
       - Ease of API use
 
     *Note: Check on other sites too*
-    - [ ] Java
+    - [x] Java
       - [ ] [Gral](http://trac.erichseifert.de/gral/) - swing, nice API  
       - [x] [JFreeChart](http://www.jfree.org/jfreechart/)
       - [ ] [JavaFX](http://docs.oracle.com/javafx/2/charts/jfxpub-charts.htm) with [JavaFX Utilities](https://github.com/gillius/jfxutils)
